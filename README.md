@@ -36,7 +36,7 @@ print.c – Simple print statement program
 
 sumofdigit.c – Finds the sum of digits of a number
 
-More files included in the project
+More files included in the project.
 
 
 🎯 Purpose
