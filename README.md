@@ -8,9 +8,9 @@ Each program focuses on building strong fundamentals in C and improving logical 
 
 Written in standard  C
 
-Suitable for beginners and students
+Suitable for beginners and students.
 
-Includes multiple small programs that explain core programming concepts
+Includes multiple small programs that explain core programming concepts.
 
 🧠 Topics Covered
 
